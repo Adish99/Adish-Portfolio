@@ -2,6 +2,7 @@ import { Code2, GraduationCap, Trophy } from "lucide-react";
 import SectionHeading from "../../components/UI/SectionHeading";
 import "./About.css";
 
+//About us page component
 const About = () => {
   return (
     <section className="about" id="about">
