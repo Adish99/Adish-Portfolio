@@ -12,6 +12,7 @@ import "./Achievements.css";
 import { fadeUp, staggerContainer } from "../../utils/animations";
 import SectionHeading from "../../components/UI/SectionHeading";
 
+//Achievements data for my Portfolio.
 const achievements = [
   {
     number: "01",
