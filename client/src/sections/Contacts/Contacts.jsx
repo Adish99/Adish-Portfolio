@@ -17,7 +17,7 @@ import { fadeUp } from "../../utils/animations";
 
 import "./Contacts.css";
 
-
+//Contact details data
 const contactDetails = [
   {
     icon: Mail,
