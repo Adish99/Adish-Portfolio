@@ -104,7 +104,7 @@ const Contact = () => {
     setIsSubmitting(false);
   }
 };
-
+//jsx
   return (
     <section className="contact" id="contact">
       <div className="contact-container">
