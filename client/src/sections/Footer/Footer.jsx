@@ -11,7 +11,7 @@ import {
 } from "react-icons/fa";
 
 import "./Footer.css";
-
+//Footer links for my portfolio
 const footerLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
