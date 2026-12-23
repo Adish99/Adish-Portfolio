@@ -23,6 +23,7 @@ const footerLinks = [
   { name: "Contact", href: "#contact" },
 ];
 
+//My SocialMedia Links Data
 const socialLinks = [
   {
     name: "GitHub",
